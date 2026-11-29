@@ -62,3 +62,4 @@ export const activeEventNotice: EventNotice = {
   // Keeps modal closed for the current session once closed
   showOncePerSession: true,
 };
+
